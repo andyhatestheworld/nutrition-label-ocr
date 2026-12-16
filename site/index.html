@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nutrition Label OCR: read food labels from photos</title>
+  <meta name="description" content="Read the nutrition table on a photo of a food label, in your browser. See the rectangles, the plain text and the values per 100 g.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nutrition Label OCR: read food labels from photos">
+  <meta property="og:description" content="Small OCR models fine-tuned on nutrition labels, with a parser that turns the text into values per 100 g. Try them on your own photo.">
+  <meta property="og:url" content="https://andyhatestheworld.github.io/nutrition-label-ocr/">
+  <meta property="og:image" content="https://andyhatestheworld.github.io/nutrition-label-ocr/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='13' cy='13' r='8.5' fill='none' stroke='%232ea043' stroke-width='4'/%3E%3Cpath d='M20 20l8 8' stroke='%232ea043' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Nutrition Label OCR</h1>
+  <p>Lupa, a family of small OCR models, reads the nutrition table on a photo of a food label. Lentila, the parser, turns
+     the text into values per 100 g. This page runs Lupa 4 and Lentila 8.</p>
+  <nav>
+    <a href="#try">Try it</a>
+    <a href="#how">How it works</a>
+    <a href="#training">Training labels</a>
+    <a href="#results">Results</a>
+    <a href="#use">Use it</a>
+    <a href="https://github.com/andyhatestheworld/nutrition-label-ocr">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section id="try">
+    <h2>Try it</h2>
+    <div class="own">
+      <label class="button" for="file">Read your own photo</label>
+      <input type="file" id="file" accept="image/*">
+      <p class="hint">The photo stays on your device: it is read right here, in your browser.
+         The first time, about 40 MB are downloaded. One photo then takes about 10 seconds on a computer, longer on a phone.</p>
+    </div>
+    <div id="progress" class="progress" role="status" hidden><i><b id="bar"></b></i><span id="step"></span></div>
+    <p id="error" class="bad" role="alert" hidden></p>
+    <p class="hint">Or pick an example. These were photographed in a shop and read beforehand.</p>
+    <div id="thumbs" class="thumbs" role="group" aria-label="Example photos"></div>
+    <h3 id="title"></h3>
+    <p id="note"></p>
+    <div class="viewer">
+      <div>
+        <div class="row">
+          <button type="button" id="showPhoto" aria-pressed="false">Photo</button>
+          <button type="button" id="showBoxes" aria-pressed="true">Rectangles</button>
+          <span id="turned" class="hint"></span>
+        </div>
+        <div id="stage" class="stage"></div>
+        <p id="picked" class="picked hint" aria-live="polite"></p>
+      </div>
+      <div>
+        <h4>Values</h4>
+        <table><thead><tr><th></th><th class="num">Read</th><th class="num" id="printedHead">On the label</th></tr></thead><tbody id="values"></tbody></table>
+        <p id="verdict"></p>
+        <h4>Plain text</h4>
+        <pre id="text" tabindex="0"></pre>
+      </div>
+    </div>
+    <p id="loadError" class="bad" hidden>The examples did not load. Opened from disk? Build the page first:
+       <code>python scripts/build_site.py</code>, then serve <code>build/site</code>.</p>
+  </section>
+
+  <section id="how">
+    <h2>How it works</h2>
+    <ol>
+      <li><b>Straighten.</b> The direction of the detected text gives the angle, so a tilted, sideways or upside down photo is turned back.</li>
+      <li><b>Read.</b> A detector finds the pieces of text and Lupa 4 reads each one.</li>
+      <li><b>Zoom in.</b> The nutrition table is cut out, enlarged and read again. If the values are still incomplete or contradict
+          the calories, it is read a third time with more contrast.</li>
+      <li><b>Understand.</b> Lentila, the parser, pairs names with values in several ways, and the calories decide between them:
+          9 x fat + 4 x carbohydrate + 4 x protein + 2 x fibre has to come close to the printed energy.</li>
+    </ol>
+  </section>
+
+  <section id="training">
+    <h2>Training labels</h2>
+    <p>Most of what Lupa learned from never existed: more than 10,000 labels were generated, with the problems of real photos
+       built in. The text on them is known exactly, so nobody had to type it.</p>
+    <div id="synthetic" class="synthetic"></div>
+    <p class="hint">The rest came from real photos, and only pieces whose numbers were known to be right.</p>
+  </section>
+
+  <section id="results">
+    <h2>Results</h2>
+    <p>Measured on 368 photos of labels that were never used for training. A label counts only when all of energy, protein,
+       carbohydrate, fat and fibre are right.</p>
+    <div id="bars" class="bars"></div>
+    <p><b>Reading is only half of it.</b> With the same text from Lupa 4, the first version of the parser, Lentila 1, got 211 labels right and
+       Lentila 8 gets 317. It looks at where the text sits, knows the order of the rows and uses the calories to
+       catch its own mistakes.</p>
+    <p class="hint">PP-OCRv6 small is the model Lupa 4 was trained from, with the same size of 21 MB.
+       About 1 label in 7 still has a missing or wrong value, so check the values before you rely on them.</p>
+  </section>
+
+  <section id="use">
+    <h2>Use it</h2>
+    <pre><code>git clone https://github.com/andyhatestheworld/nutrition-label-ocr
+cd nutrition-label-ocr
+pip install -r requirements.txt
+python read_label.py photo.jpg</code></pre>
+    <p>Or from Python:</p>
+    <pre><code>from lupa_ocr import LabelReader
+
+label = LabelReader().read("photo.jpg")
+label.values   # {"energy_kj": 1515.0, "energy_kcal": 358.0, "fat_g": 3.0, ...}
+label.text     # the plain text, one line per printed row
+label.boxes    # every piece of text with its position</code></pre>
+  </section>
+</main>
+
+<footer>
+  <p>Apache License 2.0. Built on <a href="https://github.com/PaddlePaddle/PaddleOCR">PaddleOCR</a> and
+     <a href="https://github.com/RapidAI/RapidOCR">RapidOCR</a>. Part of the training photos come from
+     <a href="https://world.openfoodfacts.org">Open Food Facts</a> contributors (CC BY-SA 3.0).</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

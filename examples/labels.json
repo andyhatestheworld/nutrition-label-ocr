@@ -1,0 +1,121 @@
+{
+  "simple": {
+    "title": "A plain label",
+    "note": "One language, one column, good light. The easy case.",
+    "values": {
+      "energy_kj": 1515.0,
+      "energy_kcal": 358.0,
+      "fat_g": 3.0,
+      "saturated_fat_g": 0.8,
+      "carbohydrates_g": 68.0,
+      "sugars_g": 2.5,
+      "fiber_g": 3.3,
+      "proteins_g": 13.0,
+      "salt_g": 0.08
+    }
+  },
+  "many-languages": {
+    "title": "Five languages on a round can",
+    "note": "Estonian, Latvian, Romanian, Serbian and Bulgarian share every cell, and the can curves away at the edges. Each value sits on the last line of its cell.",
+    "values": {
+      "energy_kj": 350.0,
+      "energy_kcal": 83.0,
+      "fat_g": 0.6,
+      "saturated_fat_g": 0.2,
+      "carbohydrates_g": 12.4,
+      "sugars_g": 5.0,
+      "fiber_g": 5.9,
+      "proteins_g": 4.1,
+      "salt_g": 0.85
+    }
+  },
+  "two-columns": {
+    "title": "Two columns of values",
+    "note": "Per 100 ml and per 330 ml bottle, plus a percentage. Only the first column counts, and the 8400 kJ / 2000 kcal reference intake below the table must not be taken for the energy.",
+    "values": {
+      "energy_kj": 213.0,
+      "energy_kcal": 50.0,
+      "fat_g": 0.1,
+      "saturated_fat_g": 0.1,
+      "carbohydrates_g": 4.2,
+      "sugars_g": 4.2,
+      "fiber_g": 0.2,
+      "proteins_g": 8.0,
+      "salt_g": 0.13
+    }
+  },
+  "no-table": {
+    "title": "No table at all",
+    "note": "The values are written in a sentence, between the allergens and the storage advice.",
+    "values": {
+      "energy_kj": 1442.0,
+      "energy_kcal": 345.0,
+      "fat_g": 25.2,
+      "saturated_fat_g": 18.1,
+      "carbohydrates_g": 3.1,
+      "sugars_g": 0.0,
+      "proteins_g": 23.8,
+      "salt_g": 1.1
+    }
+  },
+  "tilted": {
+    "title": "A tilted can",
+    "note": "Held at an angle in the shop. The photo is straightened before it is read.",
+    "values": {
+      "energy_kj": 494.0,
+      "energy_kcal": 118.0,
+      "fat_g": 2.7,
+      "saturated_fat_g": 0.4,
+      "carbohydrates_g": 0.0,
+      "sugars_g": 0.0,
+      "fiber_g": 0.0,
+      "proteins_g": 23.2,
+      "salt_g": 0.9
+    }
+  },
+  "sideways": {
+    "title": "Printed sideways",
+    "note": "The whole label runs up the side of the bag.",
+    "values": {
+      "energy_kj": 2036.0,
+      "energy_kcal": 486.0,
+      "fat_g": 22.9,
+      "saturated_fat_g": 21.1,
+      "carbohydrates_g": 61.8,
+      "sugars_g": 19.7,
+      "fiber_g": 5.3,
+      "proteins_g": 5.6,
+      "salt_g": 0.02
+    }
+  },
+  "upside-down": {
+    "title": "Upside down, with a printing mistake",
+    "note": "The photo is upside down, and the label itself is wrong: the fat row is called \"Glucide\" (carbohydrate) and its saturates \"din care zaharuri\" (of which sugars). The calories only add up when that row is read as fat.",
+    "values": {
+      "energy_kj": 1918.0,
+      "energy_kcal": 458.0,
+      "fat_g": 21.0,
+      "saturated_fat_g": 12.0,
+      "carbohydrates_g": 57.0,
+      "sugars_g": 33.0,
+      "fiber_g": 2.1,
+      "proteins_g": 6.0,
+      "salt_g": 0.49
+    }
+  },
+  "crease": {
+    "title": "Where it fails: a crease in the film",
+    "note": "A fold runs through the column of values and swallows digits: 254 kcal is read as 25, 1062 kJ as 109 and 22,0 g of fat as 12,0. Lentila then makes it worse: with only 25 kcal to go by, it takes the rest for lost decimal commas and divides it by ten. The result agrees with itself, so nothing warns about it. The printed energy was worked out from the other rows.",
+    "values": {
+      "energy_kj": 1062.0,
+      "energy_kcal": 254.0,
+      "fat_g": 22.0,
+      "saturated_fat_g": 7.3,
+      "carbohydrates_g": 0.0,
+      "sugars_g": 0.0,
+      "fiber_g": 0.0,
+      "proteins_g": 14.0,
+      "salt_g": 1.7
+    }
+  }
+}

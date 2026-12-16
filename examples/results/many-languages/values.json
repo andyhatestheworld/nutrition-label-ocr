@@ -1,0 +1,15 @@
+{
+  "values": {
+    "energy_kj": 350.0,
+    "energy_kcal": 83.0,
+    "fat_g": 0.6,
+    "saturated_fat_g": 0.2,
+    "carbohydrates_g": 12.4,
+    "sugars_g": 5.0,
+    "fiber_g": 5.9,
+    "proteins_g": 4.1,
+    "salt_g": 0.85
+  },
+  "unit": "g",
+  "warnings": []
+}

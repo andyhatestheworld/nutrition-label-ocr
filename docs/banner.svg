@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="nutrition-label-ocr: reads nutrition labels from photos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#16213a"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f8fb"/>
+      <stop offset=".55" stop-color="#e9edf3"/>
+      <stop offset="1" stop-color="#cfd6e1"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <rect width="1280" height="320" rx="24" fill="url(#bg)"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace">
+    <text x="70" y="136" font-size="47" font-weight="700" fill="#e6edf3" textLength="528" lengthAdjust="spacingAndGlyphs">nutrition-label-ocr</text>
+    <text x="72" y="180" font-size="21" fill="#9198a1">reads nutrition labels from photos</text>
+    <text x="72" y="232" font-size="17" fill="#3fb950">tilted, sideways or upside down</text>
+  </g>
+
+  <!-- a printed label with the rectangles found on it; textLength keeps them in place with any font -->
+  <g transform="translate(674 36) rotate(-4)">
+    <rect x="4" y="10" width="276" height="266" rx="5" fill="#000" fill-opacity=".55" filter="url(#soft)"/>
+    <rect width="276" height="266" rx="5" fill="url(#paper)"/>
+    <path d="M15 38H261" stroke="#1c2433" stroke-width="2"/>
+    <path d="M15 59.5H261M15 79.0H261M15 98.5H261M15 118.0H261M15 137.5H261M15 157.0H261M15 176.5H261" stroke="#b9c2ce" stroke-width=".8"/>
+    <path d="M15 197.0H261" stroke="#1c2433" stroke-width="1"/>
+    <!-- a real QR code: the link to this repository -->
+    <path transform="translate(208 204.5) scale(1.793)" d="M0 0h7v1h-7zM8 0h4v1h-4zM13 0h1v1h-1zM15 0h1v1h-1zM17 0h3v1h-3zM22 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM11 1h1v1h-1zM13 1h1v1h-1zM15 1h2v1h-2zM18 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM9 2h1v1h-1zM13 2h1v1h-1zM17 2h1v1h-1zM20 2h1v1h-1zM22 2h1v1h-1zM24 2h3v1h-3zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM11 3h2v1h-2zM14 3h1v1h-1zM16 3h2v1h-2zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h3v1h-3zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM11 4h3v1h-3zM15 4h3v1h-3zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h3v1h-3zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h3v1h-3zM12 5h1v1h-1zM16 5h3v1h-3zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h7v1h-7zM8 7h2v1h-2zM13 7h2v1h-2zM16 7h1v1h-1zM18 7h1v1h-1zM0 8h3v1h-3zM5 8h2v1h-2zM8 8h2v1h-2zM11 8h2v1h-2zM14 8h2v1h-2zM20 8h5v1h-5zM27 8h2v1h-2zM0 9h1v1h-1zM3 9h3v1h-3zM7 9h1v1h-1zM12 9h3v1h-3zM16 9h4v1h-4zM22 9h4v1h-4zM0 10h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM9 10h2v1h-2zM12 10h3v1h-3zM16 10h2v1h-2zM20 10h1v1h-1zM23 10h3v1h-3zM28 10h1v1h-1zM1 11h2v1h-2zM4 11h2v1h-2zM8 11h1v1h-1zM10 11h3v1h-3zM16 11h3v1h-3zM20 11h4v1h-4zM27 11h1v1h-1zM0 12h1v1h-1zM3 12h5v1h-5zM9 12h2v1h-2zM13 12h2v1h-2zM19 12h1v1h-1zM21 12h4v1h-4zM28 12h1v1h-1zM3 13h1v1h-1zM5 13h1v1h-1zM7 13h2v1h-2zM10 13h1v1h-1zM13 13h1v1h-1zM17 13h1v1h-1zM20 13h4v1h-4zM25 13h2v1h-2zM28 13h1v1h-1zM0 14h2v1h-2zM5 14h2v1h-2zM8 14h2v1h-2zM11 14h1v1h-1zM15 14h1v1h-1zM17 14h6v1h-6zM26 14h1v1h-1zM28 14h1v1h-1zM0 15h2v1h-2zM3 15h1v1h-1zM9 15h1v1h-1zM13 15h1v1h-1zM16 15h4v1h-4zM21 15h3v1h-3zM25 15h2v1h-2zM28 15h1v1h-1zM0 16h1v1h-1zM2 16h1v1h-1zM5 16h2v1h-2zM9 16h5v1h-5zM15 16h2v1h-2zM18 16h2v1h-2zM21 16h2v1h-2zM26 16h2v1h-2zM1 17h2v1h-2zM5 17h1v1h-1zM10 17h1v1h-1zM12 17h1v1h-1zM15 17h1v1h-1zM17 17h1v1h-1zM20 17h1v1h-1zM24 17h1v1h-1zM28 17h1v1h-1zM0 18h2v1h-2zM3 18h4v1h-4zM8 18h2v1h-2zM12 18h3v1h-3zM18 18h2v1h-2zM22 18h1v1h-1zM25 18h1v1h-1zM27 18h1v1h-1zM2 19h2v1h-2zM10 19h3v1h-3zM14 19h3v1h-3zM18 19h3v1h-3zM22 19h2v1h-2zM25 19h3v1h-3zM0 20h3v1h-3zM4 20h3v1h-3zM9 20h2v1h-2zM13 20h2v1h-2zM17 20h2v1h-2zM20 20h6v1h-6zM27 20h2v1h-2zM8 21h2v1h-2zM13 21h3v1h-3zM17 21h4v1h-4zM24 21h1v1h-1zM27 21h2v1h-2zM0 22h7v1h-7zM11 22h1v1h-1zM15 22h1v1h-1zM17 22h1v1h-1zM19 22h2v1h-2zM22 22h1v1h-1zM24 22h2v1h-2zM27 22h2v1h-2zM0 23h1v1h-1zM6 23h1v1h-1zM8 23h2v1h-2zM13 23h1v1h-1zM17 23h1v1h-1zM19 23h2v1h-2zM24 23h1v1h-1zM26 23h1v1h-1zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM9 24h5v1h-5zM15 24h1v1h-1zM17 24h1v1h-1zM20 24h6v1h-6zM0 25h1v1h-1zM2 25h3v1h-3zM6 25h1v1h-1zM10 25h1v1h-1zM12 25h1v1h-1zM15 25h2v1h-2zM18 25h2v1h-2zM25 25h1v1h-1zM27 25h1v1h-1zM0 26h1v1h-1zM2 26h3v1h-3zM6 26h1v1h-1zM8 26h3v1h-3zM12 26h4v1h-4zM17 26h3v1h-3zM24 26h1v1h-1zM26 26h3v1h-3zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM10 27h3v1h-3zM14 27h1v1h-1zM16 27h4v1h-4zM23 27h1v1h-1zM25 27h1v1h-1zM28 27h1v1h-1zM0 28h7v1h-7zM8 28h2v1h-2zM13 28h4v1h-4zM18 28h1v1h-1zM20 28h3v1h-3zM24 28h1v1h-1zM26 28h3v1h-3z" fill="#1c2433" shape-rendering="geometricPrecision"/>
+    <g font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+      <text x="18.0" y="27.0" font-size="14" font-weight="700" fill="#1c2433" textLength="136.9" lengthAdjust="spacingAndGlyphs">Nutrition declaration</text>
+      <text x="209.8" y="27.0" font-size="11" font-weight="700" fill="#1c2433" textLength="48.2" lengthAdjust="spacingAndGlyphs">per 100 g</text>
+      <text x="18.0" y="53.3" font-size="11.5" font-weight="700" fill="#1c2433" textLength="39.0" lengthAdjust="spacingAndGlyphs">Energy</text>
+      <text x="165.2" y="53.3" font-size="11.5" fill="#1c2433" textLength="92.8" lengthAdjust="spacingAndGlyphs">1515 kJ / 358 kcal</text>
+      <text x="18.0" y="72.8" font-size="11.5" font-weight="700" fill="#1c2433" textLength="17.3" lengthAdjust="spacingAndGlyphs">Fat</text>
+      <text x="232.4" y="72.8" font-size="11.5" fill="#1c2433" textLength="25.6" lengthAdjust="spacingAndGlyphs">3,0 g</text>
+      <text x="29.0" y="92.3" font-size="11.5" fill="#1c2433" textLength="92.8" lengthAdjust="spacingAndGlyphs">of which saturates</text>
+      <text x="232.4" y="92.3" font-size="11.5" fill="#1c2433" textLength="25.6" lengthAdjust="spacingAndGlyphs">0,8 g</text>
+      <text x="18.0" y="111.8" font-size="11.5" font-weight="700" fill="#1c2433" textLength="75.0" lengthAdjust="spacingAndGlyphs">Carbohydrate</text>
+      <text x="226.0" y="111.8" font-size="11.5" fill="#1c2433" textLength="32.0" lengthAdjust="spacingAndGlyphs">68,0 g</text>
+      <text x="29.0" y="131.3" font-size="11.5" fill="#1c2433" textLength="80.0" lengthAdjust="spacingAndGlyphs">of which sugars</text>
+      <text x="232.4" y="131.3" font-size="11.5" fill="#1c2433" textLength="25.6" lengthAdjust="spacingAndGlyphs">2,5 g</text>
+      <text x="18.0" y="150.8" font-size="11.5" font-weight="700" fill="#1c2433" textLength="28.2" lengthAdjust="spacingAndGlyphs">Fibre</text>
+      <text x="232.4" y="150.8" font-size="11.5" fill="#1c2433" textLength="25.6" lengthAdjust="spacingAndGlyphs">3,3 g</text>
+      <text x="18.0" y="170.3" font-size="11.5" font-weight="700" fill="#1c2433" textLength="39.7" lengthAdjust="spacingAndGlyphs">Protein</text>
+      <text x="226.0" y="170.3" font-size="11.5" fill="#1c2433" textLength="32.0" lengthAdjust="spacingAndGlyphs">13,0 g</text>
+      <text x="18.0" y="189.8" font-size="11.5" font-weight="700" fill="#1c2433" textLength="21.1" lengthAdjust="spacingAndGlyphs">Salt</text>
+      <text x="226.0" y="189.8" font-size="11.5" fill="#1c2433" textLength="32.0" lengthAdjust="spacingAndGlyphs">0,08 g</text>
+      <text x="18.0" y="217.0" font-size="8.5" fill="#5b6675" textLength="120.7" lengthAdjust="spacingAndGlyphs">Scan me: the code really works.</text>
+      <text x="18.0" y="229.0" font-size="8.5" fill="#5b6675" textLength="91.8" lengthAdjust="spacingAndGlyphs">Best before end: see lid.</text>
+    </g>
+    <g>
+      <rect x="15.0" y="13.8" width="142.9" height="17.5" rx="2" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-width="1.2"/>
+      <rect x="206.8" y="16.7" width="54.2" height="13.8" rx="2" fill="#2ea043" fill-opacity=".1" stroke="#2ea043" stroke-width="1.2"/>
+      <rect x="15.0" y="42.5" width="45.0" height="14.4" rx="2" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-width="1.2"/>
+      <rect x="162.2" y="42.5" width="98.8" height="14.4" rx="2" fill="#2ea043" fill-opacity=".1" stroke="#2ea043" stroke-width="1.2"/>
+      <rect x="15.0" y="62.0" width="23.3" height="14.4" rx="2" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-width="1.2"/>
+      <rect x="229.4" y="62.0" width="31.6" height="14.4" rx="2" fill="#2ea043" fill-opacity=".1" stroke="#2ea043" stroke-width="1.2"/>
+      <rect x="26.0" y="81.5" width="98.8" height="14.4" rx="2" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-width="1.2"/>
+      <rect x="229.4" y="81.5" width="31.6" height="14.4" rx="2" fill="#2ea043" fill-opacity=".1" stroke="#2ea043" stroke-width="1.2"/>
+      <rect x="15.0" y="101.0" width="81.0" height="14.4" rx="2" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-width="1.2"/>
+      <rect x="223.0" y="101.0" width="38.0" height="14.4" rx="2" fill="#2ea043" fill-opacity=".1" stroke="#2ea043" stroke-width="1.2"/>
+      <rect x="26.0" y="120.5" width="86.0" height="14.4" rx="2" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-width="1.2"/>
+      <rect x="229.4" y="120.5" width="31.6" height="14.4" rx="2" fill="#2ea043" fill-opacity=".1" stroke="#2ea043" stroke-width="1.2"/>
+      <rect x="15.0" y="140.0" width="34.2" height="14.4" rx="2" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-width="1.2"/>
+      <rect x="229.4" y="140.0" width="31.6" height="14.4" rx="2" fill="#2ea043" fill-opacity=".1" stroke="#2ea043" stroke-width="1.2"/>
+      <rect x="15.0" y="159.5" width="45.7" height="14.4" rx="2" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-width="1.2"/>
+      <rect x="223.0" y="159.5" width="38.0" height="14.4" rx="2" fill="#2ea043" fill-opacity=".1" stroke="#2ea043" stroke-width="1.2"/>
+      <rect x="15.0" y="179.0" width="27.1" height="14.4" rx="2" fill="#2f81f7" fill-opacity=".1" stroke="#2f81f7" stroke-width="1.2"/>
+      <rect x="223.0" y="179.0" width="38.0" height="14.4" rx="2" fill="#2ea043" fill-opacity=".1" stroke="#2ea043" stroke-width="1.2"/>
+    </g>
+  </g>
+
+  <path d="M986 160 h28 m-9 -8 l9 8 l-9 8" fill="none" stroke="#9198a1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="15.5" fill="#e6edf3">
+    <text x="1036" y="56" fill="#9198a1">{</text>
+    <text x="1050" y="78">energy_kj: <tspan fill="#3fb950">1515</tspan></text>
+    <text x="1050" y="100">energy_kcal: <tspan fill="#3fb950">358</tspan></text>
+    <text x="1050" y="122">fat_g: <tspan fill="#3fb950">3.0</tspan></text>
+    <text x="1050" y="144">saturated_fat_g: <tspan fill="#3fb950">0.8</tspan></text>
+    <text x="1050" y="166">carbohydrates_g: <tspan fill="#3fb950">68.0</tspan></text>
+    <text x="1050" y="188">sugars_g: <tspan fill="#3fb950">2.5</tspan></text>
+    <text x="1050" y="210">fiber_g: <tspan fill="#3fb950">3.3</tspan></text>
+    <text x="1050" y="232">proteins_g: <tspan fill="#3fb950">13.0</tspan></text>
+    <text x="1050" y="254">salt_g: <tspan fill="#3fb950">0.08</tspan></text>
+    <text x="1036" y="276" fill="#9198a1">}</text>
+  </g>
+</svg>

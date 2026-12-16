@@ -1,0 +1,24 @@
+Lupa and Lentila
+Copyright 2026 Andrei-Florin Opriș
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes work from:
+
+- PaddleOCR / PP-OCRv6 (https://github.com/PaddlePaddle/PaddleOCR)
+  Copyright (c) PaddlePaddle Authors, Apache License 2.0.
+  models/lupa4_rec.onnx is a MODIFIED version of the PP-OCRv6 small text
+  recognition model: its weights were fine-tuned on pieces of nutrition labels.
+  models/ppocrv6_small_det.onnx (text detection, as converted by RapidOCR) and
+  models/charset.txt (the character list) are unchanged.
+
+- RapidOCR (https://github.com/RapidAI/RapidOCR)
+  Copyright (c) RapidOCR Authors, Apache License 2.0.
+  Installed as a dependency. site/ocr.js follows its steps in JavaScript.
+
+Training data:
+
+- Part of the real photos the models were fine-tuned on come from Open Food Facts
+  (https://world.openfoodfacts.org), (c) Open Food Facts contributors, licensed
+  under CC BY-SA 3.0. Product values from Open Food Facts are licensed under the
+  ODbL. No Open Food Facts photo or value is included in this repository.

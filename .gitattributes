@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# byte for byte: the models depend on it
+models/charset.txt -text
+*.onnx binary
+*.jpg binary
+*.png binary
